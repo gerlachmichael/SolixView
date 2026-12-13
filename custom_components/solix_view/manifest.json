@@ -1,0 +1,14 @@
+{
+  "domain": "solix_view",
+  "name": "Solix View",
+  "after_dependencies": ["recorder", "anker_solix"],
+  "codeowners": ["@gerlachmichael"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/gerlachmichael/SolixView",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
