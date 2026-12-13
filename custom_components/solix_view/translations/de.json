@@ -1,0 +1,195 @@
+{
+  "config": {
+    "step": {
+      "battery": {
+        "title": "Solix View – Akku",
+        "description": "Die Entitäten der Anker-Solix-Integration sind bereits vorgeschlagen. Bitte prüfen.",
+        "data": {
+          "soc": "Akku-Füllstand",
+          "capacity_kwh": "Akkukapazität",
+          "min_soc": "Entladegrenze (Reserve)",
+          "bat_power": "Akkuleistung (optional)",
+          "bat_invert": "Vorzeichen Akkuleistung umkehren (Standard: positiv = Laden)",
+          "sb_out": "Ausgangsleistung der Solarbank ins Haus"
+        }
+      },
+      "solar": {
+        "title": "Solarmodule",
+        "data": {
+          "pv1": "Modul 1 Leistung",
+          "pv1_name": "Modul 1 Name",
+          "pv2": "Modul 2 Leistung",
+          "pv2_name": "Modul 2 Name",
+          "pv3": "Modul 3 Leistung",
+          "pv3_name": "Modul 3 Name",
+          "pv4": "Modul 4 Leistung",
+          "pv4_name": "Modul 4 Name",
+          "pv_total": "PV-Gesamtleistung (optional, sonst Summe der Module)",
+          "module_wp": "Nennleistung je Modul",
+          "peak_wp": "PV-Spitzenleistung gesamt (für Wetterprognose)"
+        }
+      },
+      "house": {
+        "title": "Haus und Netz",
+        "description": "„Netz“: Sensoren am Netzanschluss (z. B. Anker Smart Meter, Shelly 3EM). Der Hausverbrauch je Phase wird dann aus Netz + Solarbank-Einspeisung berechnet.",
+        "data": {
+          "phase_mode": "Was messen die Phasen-Sensoren?",
+          "l1": "Phase L1",
+          "l2": "Phase L2",
+          "l3": "Phase L3",
+          "feed_phase": "Phase, auf der die Solarbank einspeist",
+          "grid": "Netzleistung gesamt (optional, sonst Summe der Phasen)",
+          "grid_invert": "Vorzeichen Netz umkehren (Standard: positiv = Bezug)"
+        }
+      },
+      "extras": {
+        "title": "Wetter und Preise",
+        "data": {
+          "weather": "Wetter-Entität",
+          "forecast": "PV-Prognose-Sensor (optional, z. B. Anker „Solar forecast today“ oder Forecast.Solar „Restproduktion heute“)",
+          "price": "Strompreis Bezug",
+          "feed_in": "Einspeisevergütung"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Solix View ist bereits eingerichtet.",
+      "single_instance_allowed": "Solix View ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "battery": {
+        "title": "Solix View – Akku",
+        "description": "Die Entitäten der Anker-Solix-Integration sind bereits vorgeschlagen. Bitte prüfen.",
+        "data": {
+          "soc": "Akku-Füllstand",
+          "capacity_kwh": "Akkukapazität",
+          "min_soc": "Entladegrenze (Reserve)",
+          "bat_power": "Akkuleistung (optional)",
+          "bat_invert": "Vorzeichen Akkuleistung umkehren (Standard: positiv = Laden)",
+          "sb_out": "Ausgangsleistung der Solarbank ins Haus"
+        }
+      },
+      "solar": {
+        "title": "Solarmodule",
+        "data": {
+          "pv1": "Modul 1 Leistung",
+          "pv1_name": "Modul 1 Name",
+          "pv2": "Modul 2 Leistung",
+          "pv2_name": "Modul 2 Name",
+          "pv3": "Modul 3 Leistung",
+          "pv3_name": "Modul 3 Name",
+          "pv4": "Modul 4 Leistung",
+          "pv4_name": "Modul 4 Name",
+          "pv_total": "PV-Gesamtleistung (optional, sonst Summe der Module)",
+          "module_wp": "Nennleistung je Modul",
+          "peak_wp": "PV-Spitzenleistung gesamt (für Wetterprognose)"
+        }
+      },
+      "house": {
+        "title": "Haus und Netz",
+        "description": "„Netz“: Sensoren am Netzanschluss (z. B. Anker Smart Meter, Shelly 3EM). Der Hausverbrauch je Phase wird dann aus Netz + Solarbank-Einspeisung berechnet.",
+        "data": {
+          "phase_mode": "Was messen die Phasen-Sensoren?",
+          "l1": "Phase L1",
+          "l2": "Phase L2",
+          "l3": "Phase L3",
+          "feed_phase": "Phase, auf der die Solarbank einspeist",
+          "grid": "Netzleistung gesamt (optional, sonst Summe der Phasen)",
+          "grid_invert": "Vorzeichen Netz umkehren (Standard: positiv = Bezug)"
+        }
+      },
+      "extras": {
+        "title": "Wetter und Preise",
+        "data": {
+          "weather": "Wetter-Entität",
+          "forecast": "PV-Prognose-Sensor (optional, z. B. Anker „Solar forecast today“ oder Forecast.Solar „Restproduktion heute“)",
+          "price": "Strompreis Bezug",
+          "feed_in": "Einspeisevergütung"
+        }
+      }
+    }
+  },
+  "selector": {
+    "phase_mode": {
+      "options": {
+        "grid": "Netz (Smart Meter am Hausanschluss)",
+        "house": "Hausverbrauch"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv_power": {
+        "name": "PV-Leistung"
+      },
+      "house_power": {
+        "name": "Hausverbrauch"
+      },
+      "house_power_l1": {
+        "name": "Hausverbrauch L1"
+      },
+      "house_power_l2": {
+        "name": "Hausverbrauch L2"
+      },
+      "house_power_l3": {
+        "name": "Hausverbrauch L3"
+      },
+      "grid_import_power": {
+        "name": "Netzbezug"
+      },
+      "grid_export_power": {
+        "name": "Einspeisung"
+      },
+      "soc_min_24h": {
+        "name": "Akku Minimum 24 h"
+      },
+      "soc_max_24h": {
+        "name": "Akku Maximum 24 h"
+      },
+      "soc_forecast": {
+        "name": "Akku-Prognose Sonnenuntergang"
+      },
+      "time_to_full": {
+        "name": "Zeit bis Akku voll"
+      },
+      "time_to_empty": {
+        "name": "Zeit bis Akku leer"
+      },
+      "autarky_today": {
+        "name": "Autarkie heute"
+      },
+      "self_consumption_today": {
+        "name": "Eigenverbrauch heute"
+      },
+      "autarky_month": {
+        "name": "Autarkie Monat"
+      },
+      "self_consumption_month": {
+        "name": "Eigenverbrauch Monat"
+      },
+      "pv_energy_today": {
+        "name": "PV-Energie heute"
+      },
+      "house_energy_today": {
+        "name": "Verbrauch heute"
+      },
+      "grid_import_today": {
+        "name": "Netzbezug heute"
+      },
+      "grid_export_today": {
+        "name": "Einspeisung heute"
+      },
+      "savings_today": {
+        "name": "Ersparnis heute"
+      },
+      "savings_month": {
+        "name": "Ersparnis Monat"
+      },
+      "savings_year": {
+        "name": "Ersparnis Jahr"
+      }
+    }
+  }
+}

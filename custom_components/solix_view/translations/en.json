@@ -1,0 +1,195 @@
+{
+  "config": {
+    "step": {
+      "battery": {
+        "title": "Solix View – battery",
+        "description": "Entities of the Anker Solix integration are pre-selected. Please check.",
+        "data": {
+          "soc": "Battery state of charge",
+          "capacity_kwh": "Battery capacity",
+          "min_soc": "Discharge limit (reserve)",
+          "bat_power": "Battery power (optional)",
+          "bat_invert": "Invert battery power sign (default: positive = charging)",
+          "sb_out": "Solarbank output power to home"
+        }
+      },
+      "solar": {
+        "title": "Solar modules",
+        "data": {
+          "pv1": "Module 1 power",
+          "pv1_name": "Module 1 name",
+          "pv2": "Module 2 power",
+          "pv2_name": "Module 2 name",
+          "pv3": "Module 3 power",
+          "pv3_name": "Module 3 name",
+          "pv4": "Module 4 power",
+          "pv4_name": "Module 4 name",
+          "pv_total": "PV total power (optional, else sum of modules)",
+          "module_wp": "Rated power per module",
+          "peak_wp": "Total PV peak power (for weather forecast)"
+        }
+      },
+      "house": {
+        "title": "House and grid",
+        "description": "\"Grid\": sensors at the grid connection; house consumption per phase = grid + Solarbank output.",
+        "data": {
+          "phase_mode": "What do the phase sensors measure?",
+          "l1": "Phase L1",
+          "l2": "Phase L2",
+          "l3": "Phase L3",
+          "feed_phase": "Phase the Solarbank feeds into",
+          "grid": "Total grid power (optional, else sum of phases)",
+          "grid_invert": "Invert grid sign (default: positive = import)"
+        }
+      },
+      "extras": {
+        "title": "Weather and prices",
+        "data": {
+          "weather": "Weather entity",
+          "forecast": "PV forecast sensor (optional)",
+          "price": "Electricity price",
+          "feed_in": "Feed-in tariff"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "single_instance_allowed": "Already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "battery": {
+        "title": "Solix View – battery",
+        "description": "Entities of the Anker Solix integration are pre-selected. Please check.",
+        "data": {
+          "soc": "Battery state of charge",
+          "capacity_kwh": "Battery capacity",
+          "min_soc": "Discharge limit (reserve)",
+          "bat_power": "Battery power (optional)",
+          "bat_invert": "Invert battery power sign (default: positive = charging)",
+          "sb_out": "Solarbank output power to home"
+        }
+      },
+      "solar": {
+        "title": "Solar modules",
+        "data": {
+          "pv1": "Module 1 power",
+          "pv1_name": "Module 1 name",
+          "pv2": "Module 2 power",
+          "pv2_name": "Module 2 name",
+          "pv3": "Module 3 power",
+          "pv3_name": "Module 3 name",
+          "pv4": "Module 4 power",
+          "pv4_name": "Module 4 name",
+          "pv_total": "PV total power (optional, else sum of modules)",
+          "module_wp": "Rated power per module",
+          "peak_wp": "Total PV peak power (for weather forecast)"
+        }
+      },
+      "house": {
+        "title": "House and grid",
+        "description": "\"Grid\": sensors at the grid connection; house consumption per phase = grid + Solarbank output.",
+        "data": {
+          "phase_mode": "What do the phase sensors measure?",
+          "l1": "Phase L1",
+          "l2": "Phase L2",
+          "l3": "Phase L3",
+          "feed_phase": "Phase the Solarbank feeds into",
+          "grid": "Total grid power (optional, else sum of phases)",
+          "grid_invert": "Invert grid sign (default: positive = import)"
+        }
+      },
+      "extras": {
+        "title": "Weather and prices",
+        "data": {
+          "weather": "Weather entity",
+          "forecast": "PV forecast sensor (optional)",
+          "price": "Electricity price",
+          "feed_in": "Feed-in tariff"
+        }
+      }
+    }
+  },
+  "selector": {
+    "phase_mode": {
+      "options": {
+        "grid": "Grid (smart meter)",
+        "house": "House consumption"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "pv_power": {
+        "name": "PV power"
+      },
+      "house_power": {
+        "name": "House consumption"
+      },
+      "house_power_l1": {
+        "name": "House consumption L1"
+      },
+      "house_power_l2": {
+        "name": "House consumption L2"
+      },
+      "house_power_l3": {
+        "name": "House consumption L3"
+      },
+      "grid_import_power": {
+        "name": "Grid import"
+      },
+      "grid_export_power": {
+        "name": "Grid export"
+      },
+      "soc_min_24h": {
+        "name": "Battery minimum 24 h"
+      },
+      "soc_max_24h": {
+        "name": "Battery maximum 24 h"
+      },
+      "soc_forecast": {
+        "name": "Battery forecast at sunset"
+      },
+      "time_to_full": {
+        "name": "Time until battery full"
+      },
+      "time_to_empty": {
+        "name": "Time until battery empty"
+      },
+      "autarky_today": {
+        "name": "Self-sufficiency today"
+      },
+      "self_consumption_today": {
+        "name": "Self-consumption today"
+      },
+      "autarky_month": {
+        "name": "Self-sufficiency month"
+      },
+      "self_consumption_month": {
+        "name": "Self-consumption month"
+      },
+      "pv_energy_today": {
+        "name": "PV energy today"
+      },
+      "house_energy_today": {
+        "name": "Consumption today"
+      },
+      "grid_import_today": {
+        "name": "Grid import today"
+      },
+      "grid_export_today": {
+        "name": "Grid export today"
+      },
+      "savings_today": {
+        "name": "Savings today"
+      },
+      "savings_month": {
+        "name": "Savings month"
+      },
+      "savings_year": {
+        "name": "Savings year"
+      }
+    }
+  }
+}
